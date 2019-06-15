@@ -13,7 +13,9 @@ No final da aula, entregar via Moodle um documento contendo a saída dos comando
 
 Apagando instalações antigas:
 
-`sudo apt-get -y remove docker docker-engine docker.io`
+```
+sudo apt-get -y remove docker docker-engine docker.io
+```
 
 Instalando dependências e fontes:
 
