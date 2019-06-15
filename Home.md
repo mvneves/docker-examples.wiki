@@ -6,9 +6,6 @@ O Docker é uma aplicação que torna simples e fácil executar processos de apl
 
 Nessa tarefa você fará o passo a passo para começar a utilizar container com Docker.
 
-Entrega:
-No final da aula, entregar via Moodle um documento contendo a saída dos comandos comprovando a conclusão de todos os passos da tarefa.
-
 ## Passo 1 — Instalando o Docker
 
 Apagando instalações antigas:
