@@ -253,7 +253,7 @@ docker commit -m "What did you do to the image" -a "Author Name" id-do-contêine
 Por exemplo:
 
 ```
-docker commit -m "added apache" -a "Sunday Ogwu-Chinuwa" d9b100f2f636 finid/ubuntu-apache
+docker commit -m "added apache" -a "Marcelo Veiga Neves" d9b100f2f636 mvneves/ubuntu-apache
 ```
 
 **Nota:** Quando você confirma ou faz commit de uma imagem, a nova imagem é salva localmente, isto é, no seu computador. Posteriormente nesse tutorial, você irá aprender como carregar uma imagem para um registro Docker como o Docker Hub de forma que ela possa ser acessada e utilizada por você e por outras pessoas.
@@ -267,7 +267,7 @@ docker images
 A saída deve ser semelhante a essa:
 
 ```
-finid/ubuntu-apache       latest              62359544c9ba        50 seconds ago      206.6 MB
+mvneves/ubuntu-apache       latest              62359544c9ba        50 seconds ago      206.6 MB
 ubuntu              latest              c5f1cf30c96b        7 days ago          120.8 MB
 hello-world         latest              94df4f0ce8a4        2 weeks ago         967 B
 ```
@@ -331,7 +331,7 @@ docker push username-do-registro-docker/nome-da-imagem-docker
 Levará algum tempo para completar, e quando estiver completo, a saída será semelhante à seguinte:
 
 ```
-The push refers to a repository [docker.io/finid/ubuntu-apache]
+The push refers to a repository [docker.io/mvneves/ubuntu-apache]
 e3fbbfb44187: Pushed
 5f70bf18a086: Pushed
 a3b5c80a4eba: Pushed
@@ -342,12 +342,12 @@ a3b5c80a4eba: Pushed
 ...
 ```
 
-Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta no DockerHub.
+Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta no Docker Hub.
 
 Se uma tentativa de envio resultar em um erro desse tipo, então você provavelmente não fez login:
 
 ```
-The push refers to a repository [docker.io/finid/ubuntu-apache]
+The push refers to a repository [docker.io/mvneves/ubuntu-apache]
 e3fbbfb44187: Preparing
 5f70bf18a086: Preparing
 a3b5c80a4eba: Preparing
