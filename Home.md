@@ -19,44 +19,63 @@ sudo apt-get -y remove docker docker-engine docker.io
 
 Instalando dependências e fontes:
 
-`sudo apt-get update`
-`sudo apt-get install -y apt-transport-https ca-certificates wget software-properties-common`
-`wget https://download.docker.com/linux/debian/gpg`
-`sudo apt-key add gpg`
-`echo "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee -a /etc/apt/sources.list.d/docker.list`
-`sudo apt-get update`
-`sudo apt-cache policy docker-ce`
+```
+sudo apt-get update
+sudo apt-get install -y apt-transport-https ca-certificates wget software-properties-common
+wget https://download.docker.com/linux/debian/gpg
+sudo apt-key add gpg
+echo "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee -a /etc/apt/sources.list.d/docker.list
+sudo apt-get update
+sudo apt-cache policy docker-ce
+```
 
 Instalando o Docker:
 
+```
 sudo apt-get -y install docker-ce
-Passo 2 — Executando o Comando Docker sem Sudo (Opcional)
+```
+
+## Passo 2 — Executando o Comando Docker sem Sudo (Opcional)
+
 Por padrão, executar o comando docker requer privilégios de root - isto é, você tem de prefixar o comando com sudo. Ele também pode ser executado por um usuário no grupo docker, que é automaticamente criado durante a instalação do Docker. Se você tentar executar o comando docker sem prefixá-lo com sudo ou sem ser do grupo docker, você obterá uma saída semelhante a essa:
 
-Output
+```
 docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.
 See 'docker run --help'.
+````
 Se você quiser evitar digitar sudo sempre que você executar o comando docker, adicione o seu usuário ao grupo docker:
 
+```
 sudo usermod -aG docker $(whoami)
+````
+
 Você precisará deslogar e logar novamente com o mesmo usuário para habilitar essa alteração.
 
 Se você precisar adicionar um usuário com o qual você não está logado ao grupo docker, declare aquele usuário explicitamente usando:
 
+```
 sudo usermod -aG docker username
+```
+
 O restante desse artigo assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
 
-Passo 3 — Utilizando o Comando Docker
+## Passo 3 — Utilizando o Comando Docker
+
 Com o Docker instalado e funcionando, agora é hora de começar a familiarizar-se com o utilitário de linha de comando. Utilizar o docker consiste em passar a ele uma cadeia de opções seguida de argumentos. A sintaxe assume essa forma:
 
+```
 docker [option] [command] [arguments]
+```
+
 Para ver todos os subcomandos disponíveis, digite:
 
+```
 docker
+```
+
 A partir do Docker 1.11.1, a lista completa de subcomandos disponíveis inclui:
 
-Output
-
+```
     attach    Attach to a running container
     build     Build an image from a Dockerfile
     commit    Create a new image from a container's changes
@@ -99,31 +118,47 @@ Output
     version   Show the Docker version information
     volume    Manage Docker volumes
     wait      Block until a container stops, then print its exit code
+```
+
 Para ver as chaves disponíveis para um comando específico, digite:
 
+```
 docker subcomando-docker --help
+```
+
 Para ver informações globais de sistema sobre o Docker, utilize:
 
+```
 docker info
-Passo 4 — Trabalhando com Imagens do Docker
+```
+
+## Passo 4 — Trabalhando com Imagens do Docker
+
 Os contêineres Docker são executados a partir de imagens Docker. Por padrão, ele puxa essas imagens do Docker Hub, um cadastro de imagens gerenciado pela Docker, a empresa por trás do projeto Docker. Qualquer um pode construir e hospedar imagens Docker no Docker Hub, assim muitas aplicações e distribuições Linux que você vai precisar para rodar o Docker tem imagens que são mantidas no Docker hub.
 
 Para verificar se você pode acessar e baixar imagens a partir do Docker hub, digite:
 
+```
 docker run hello-world
+```
+
 A saída, que deve incluir o que se segue, deve indicar que o Docker está executando corretamente:
 
-[secondary-label Output]
+```
 Hello from Docker.
 This message shows that your installation appears to be working correctly.
 ...
+```
+
 Você pode procurar por imagens disponíveis no Docker Hub utilizando o comando docker com o subcomando search. Por exemplo, para procurar por uma imagem Ubuntu, digite:
 
+```
 docker search ubuntu
+```
+
 O script vai rastrear o Docker Hub e retornar uma listagem de todas as imagens cujo nome corresponde à string de pesquisa. Nesse caso, a saída será semelhante à seguinte:
 
-Output
-
+```
 NAME                              DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
 ubuntu                            Ubuntu is a Debian-based Linux operating s...   3808      [OK]       
 ubuntu-upstart                    Upstart is an event-based replacement for ...   61        [OK]       
@@ -138,42 +173,68 @@ maxexcloo/ubuntu                  Docker base image built on Ubuntu with Sup... 
 admiringworm/ubuntu               Base ubuntu images based on the official u...   1                    [OK]
 
 ...
+```
+
 Na coluna OFICIAL, OK indica uma imagem construída e suportada pela empresa por trás do projeto. Uma vez que você tenha identificado a imagem que você gostaria de usar, você pode baixá-la para seu computador utilizando o subcomando pull, dessa forma:
 
+```
 docker pull ubuntu
+```
+
 Depois de uma imagem ter sido baixada, você pode então executar um contêiner usando a imagem com o subcomando run. Se uma imagem não tiver sido baixada quando o docker é executado com o subcomando run, o cliente Docker irá primeiro baixar a imagem, depois executar um contêiner utilizando-a:
 
+```
 docker run ubuntu
+```
+
 Para ver as imagens que foram baixadas em seu computador, digite:
 
+```
 docker images
+```
+
 A saída deve se parecer com algo assim:
 
+```
 Output
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 ubuntu              latest              c5f1cf30c96b        7 days ago          120.8 MB
 hello-world         latest              94df4f0ce8a4        2 weeks ago         967 B
+```
+
 Como você verá adiante nesse tutorial, imagens que você utiliza para executar contêineres podem ser modificadas e utilizadas para gerar novas imagens, que podem então ser carregadas (pushed é o termo técnico) para o Docker Hub ou outro registro Docker.
 
-Passo 5 — Executando um Contêiner Docker
+## Passo 5 — Executando um Contêiner Docker
+
 O contêiner hello-world que você executou previamente é um exemplo de contêiner que executa e sai, depois de emitir uma mensagem de teste. Os contêineres, contudo, podem ser muito mais úteis do que isso, e eles podem ser interativos. Afinal, eles são semelhantes às maquinas virtuais, apenas com recursos mais amigáveis.
 
 Como um exemplo, vamos executar um contêiner utilizando a última imagem do Ubuntu. A combinação das chaves -i e -t fornece a você acesso ao shell interativo dentro do contêiner:
 
+```
 docker run -it ubuntu
+```
+
 Seu prompt de comando deve mudar para refletir o fato de que você está agora trabalhando dentro do contêiner e deve assumir essa forma:
 
-Output
+```
 root@d9b100f2f636:/#
 Importante: Observe o id do contêiner no prompt de comando. Nesse exemplo, ele é d9b100f2f636.
+```
 
 Agora você pode executar qualquer comando dentro do contêiner. Por exemplo, vamos atualizar o banco de dados de pacotes dentro do contêiner. Não é necessário prefixar qualquer comando com sudo, porque você está operando dentro do contêiner com privilégios de root:
 
+```
 apt-get update
+```
+
 A seguir instale qualquer aplicação nele. Vamos instalar o apache, por exemplo.
 
+```
 apt-get install -y apache2
-Passo 6 — Confirmando Alterações em um Contêiner para uma Imagem Docker
+```
+
+## Passo 6 — Confirmando Alterações em um Contêiner para uma Imagem Docker
+
 Quando você inicia uma imagem Docker, você pode criar, modificar, e deletar arquivos da mesma forma que você faz em uma máquina virtual. As alterações que você realiza somente serão aplicadas àquele contêiner. Você pode iniciá-lo e pará-lo, mas uma vez que você o destrói com o comando docker rm, as alterações serão perdidas para sempre.
 
 Essa seção mostra como salvar o estado de um contêiner como uma nova imagem Docker.
@@ -182,61 +243,98 @@ Após a instalação do nodejs dentro do contêiner Ubuntu, você tem agora um c
 
 Para salvar o estado do contêiner como uma nova imagem, primeiro saia dele:
 
+```
 exit
+```
+
 Depois, confirme as alterações para uma nova instância de imagem Docker utilizando o seguinte comando. A chave -m é para a mensagem que ajuda você e outras pessoas saberem quais alterações você fez, enquanto que a chave -a é utilizada para especificar o autor. O ID do contêiner é o que você anotou anteriormente no tutorial quando você iniciou a sessão interativa de docker. A menos que você tenha criado repositórios adicionais no Docker Hub, o repositório é geralmente o seu nome de usuário do Docker Hub:
 
+```
 docker commit -m "What did you do to the image" -a "Author Name" id-do-contêiner repositório/nome_da_nova_imagem
+```
+
 Por exemplo:
 
-docker commit -m "added apache" -a "Sunday Ogwu-Chinuwa" d9b100f2f636 finid/ubuntu-nodejs
-Nota: Quando você confirma ou faz commit de uma imagem, a nova imagem é salva localmente, isto é, no seu computador. Posteriormente nesse tutorial, você irá aprender como carregar uma imagem para um registro Docker como o Docker Hub de forma que ela possa ser acessada e utilizada por você e por outras pessoas.
+```
+docker commit -m "added apache" -a "Sunday Ogwu-Chinuwa" d9b100f2f636 finid/ubuntu-apache
+```
+
+**Nota:** Quando você confirma ou faz commit de uma imagem, a nova imagem é salva localmente, isto é, no seu computador. Posteriormente nesse tutorial, você irá aprender como carregar uma imagem para um registro Docker como o Docker Hub de forma que ela possa ser acessada e utilizada por você e por outras pessoas.
 
 Após a conclusão dessa operação, a listagem de imagens Docker no seu computador agora deve mostrar a nova imagem, bem como a antiga de onde ela se derivou:
 
+```
 docker images
+```
+
 A saída deve ser semelhante a essa:
 
-Output
-finid/ubuntu-nodejs       latest              62359544c9ba        50 seconds ago      206.6 MB
+```
+finid/ubuntu-apache       latest              62359544c9ba        50 seconds ago      206.6 MB
 ubuntu              latest              c5f1cf30c96b        7 days ago          120.8 MB
 hello-world         latest              94df4f0ce8a4        2 weeks ago         967 B
-No exemplo acima, ubuntu-nodejs é a nova imagem, que foi derivada da imagem ubuntu existente no Docker Hub. A diferença no tamanho reflete as alterações que foram realizadas. E nesse exemplo, a alteração foi que o NodeJS foi instalado. Assim, da próxima vez que você precisar executar um contêiner utilizando Ubuntu com NodeJS pré-instalado, você pode simplesmente utilizar a nova imagem. Imagens podem também ser construídas a partir do que é chamado Dockerfile. Mas esse é um processo mais avançado que está fora do escopo deste artigo.
+```
 
-Passo 7 — Listando Contêineres Docker
+No exemplo acima, ubuntu-apache é a nova imagem, que foi derivada da imagem ubuntu existente no Docker Hub. A diferença no tamanho reflete as alterações que foram realizadas. E nesse exemplo, a alteração foi que o NodeJS foi instalado. Assim, da próxima vez que você precisar executar um contêiner utilizando Ubuntu com NodeJS pré-instalado, você pode simplesmente utilizar a nova imagem. Imagens podem também ser construídas a partir do que é chamado Dockerfile. Mas esse é um processo mais avançado que está fora do escopo deste artigo.
+
+## Passo 7 — Listando Contêineres Docker
+
 Após a utilização do Docker por um tempo, você terá muitos contêineres ativos (executando) e inativos em seu computador. Para visualizar os ativos, utilize:
 
+```
 docker ps
+```
+
 Você verá uma saída semelhante à seguinte:
 
-Output
+```
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 f7c79cc556dd        ubuntu              "/bin/bash"         3 hours ago         Up 3 hours                              silly_spence
+```
+
 Para ver todos os contêineres - ativos e inativos, passe ao comando a chave -a:
 
+```
 docker ps -a
+```
+
 Para ver o último contêiner que você criou, passe ao comando a chave -l:
 
+```
 docker ps -l
+```
+
 A paralisação de um contêiner executando ou ativo é tão simples como digitar:
 
+```
 docker stop id-do-contêiner
+```
+
 O container-id pode ser encontrado na saída do comando docker ps.
 
-Step 8 — Carregando Imagens Docker para um Repositório Docker
+## Passo 8 — Carregando Imagens Docker para um Repositório Docker
+
 O próximo passo lógico depois da criação de uma nova imagem a partir de uma imagem existente é compartilhá-la com alguns de seus amigos, com o mundo inteiro no Docker Hub, ou com outro registro Docker que você tenha acesso. Para carregar uma imagem para o Docker Hub ou qualquer outro registro Docker, você deve possuir uma conta lá.
 
-Essa seção lhe mostra como carregar uma imagem para o Docker Hub. Para aprender como criar seu próprio registro Docker particular, confira How To Set Up a Private Docker Registry on Ubuntu 14.04.
+Essa seção lhe mostra como carregar uma imagem para o Docker Hub. Para aprender como criar seu próprio registro Docker particular, confira [How To Set Up a Private Docker Registry on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-private-docker-registry-on-ubuntu-14-04).
+
 
 Para criar uma conta no Docker Hub, registre-se no Docker Hub. Posteriormente, para carregar a sua imagem, primeiro faça o login no Docker Hub. Você será solicitado a se autenticar:
 
+```
 docker login -u username-do-registro-docker
+```
+
 Se você especificou sua senha corretamente, a autenticação será realizada com sucesso. Então, você poderá carregar sua própria imagem utilizando:
 
+```
 docker push username-do-registro-docker/nome-da-imagem-docker
+```
+
 Levará algum tempo para completar, e quando estiver completo, a saída será semelhante à seguinte:
 
-Output
-The push refers to a repository [docker.io/finid/ubuntu-nodejs]
+```
+The push refers to a repository [docker.io/finid/ubuntu-apache]
 e3fbbfb44187: Pushed
 5f70bf18a086: Pushed
 a3b5c80a4eba: Pushed
@@ -245,14 +343,14 @@ a3b5c80a4eba: Pushed
 7aae4540b42d: Pushed
 
 ...
-Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta, como aquele mostrado na imagem abaixo:
+```
 
-
+Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta no DockerHub.
 
 Se uma tentativa de envio resultar em um erro desse tipo, então você provavelmente não fez login:
 
-Output
-The push refers to a repository [docker.io/finid/ubuntu-nodejs]
+```
+The push refers to a repository [docker.io/finid/ubuntu-apache]
 e3fbbfb44187: Preparing
 5f70bf18a086: Preparing
 a3b5c80a4eba: Preparing
@@ -260,6 +358,12 @@ a3b5c80a4eba: Preparing
 3ce512daaf78: Preparing
 7aae4540b42d: Waiting
 unauthorized: authentication required
+```
+
 Faça login, depois tente o envio novamente.
 
-Fonte: https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-16-04-pt
+
+## Referências:
+
+* https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-16-04-pt
+
