@@ -1,5 +1,5 @@
 
-Bem vindos à wiki com atividaes práticas usando containers!
+Bem vindos à wiki para atividades práticas usando containers!
 
 
 ***
