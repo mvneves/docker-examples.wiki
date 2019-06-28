@@ -112,5 +112,8 @@ Alterar a configuração da VM e remover boot via CD/DVD. A partir de agora a VM
 
 Iniciar a VM novamente.
 
+Logar na VM via SSH (dessa vez usando a chave privada criada anteriormente).
+
+Alterar a senha da VM novamente.
 
 
