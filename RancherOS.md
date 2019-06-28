@@ -58,5 +58,16 @@ ssh_authorized_keys:
 
 Gerar um par de chaves RSA (usar puttygen.exe no Windows ou ssh-keygen no Linux) e copiar o conteúdo da chave pública para o campo <KEY> do arquivo cloud-config.yml.
 
+Verificar o nome do dispositivo de disco da VM (no exemplo abaixo, é /dev/sda):
+```
+sudo fdisk -l
+Disk /dev/sda: 10 GiB, 10737418240 bytes, 20971520 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+```
 
-
+Instalar RancherOS no disco da VM:
+```
+sudo ros install -c cloud-config.yml -d /dev/sda
+```
