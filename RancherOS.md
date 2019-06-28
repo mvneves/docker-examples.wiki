@@ -68,11 +68,14 @@ I/O size (minimum/optimal): 512 bytes / 512 bytes
 ```
 
 Instalar RancherOS no disco da VM:
+
 ```
 sudo ros install -c cloud-config.yml -d /dev/sda
 ```
+
 Exemplo de saída do comando de instalação:
 
+```
 [rancher@rancher ~]$ sudo ros install -c cloud-config.yml -d /dev/sda
 INFO[0000] No install type specified...defaulting to generic 
 Installing from rancher/os:v1.5.2
