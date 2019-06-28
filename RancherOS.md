@@ -7,7 +7,7 @@
 - Baixar a última versão do RancherOS.iso (https://github.com/rancher/os/releases/)
 - Baixar os binários do putty.exe e puttygen.exe, se estiver usando Windows (https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
-# Instalação
+# RancherOS
 
 Criar uma nova máquina virtual para o RancherOS usando VirtualBox com as seguintes configurações:
 
@@ -121,9 +121,16 @@ Alterar a senha da VM novamente.
 
 ## Rancher
 
+## Instalação
+
 Loger na VM via SSH e instalar iniciar um container contando o rancher:
 
 ```
 sudo docker run -d --restart=unless-stopped -p 8080:8080 rancher/server:stable
 ```
 
+Na máquina host, abrir um browser para o IP da VM usando a porta 8080 (exemplo: http://ip-da-vm:8080)
+
+### Configuração
+
+Adicionar uma novo nó na infraestrutura, através do menu INFRAESTRUCTURE > Node e escolher a opção Add host. Seguir as instruções da página. Ao final, copiar a linha de comando para registrar o node 
