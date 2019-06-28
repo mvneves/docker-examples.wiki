@@ -71,3 +71,46 @@ Instalar RancherOS no disco da VM:
 ```
 sudo ros install -c cloud-config.yml -d /dev/sda
 ```
+Exemplo de saída do comando de instalação:
+
+[rancher@rancher ~]$ sudo ros install -c cloud-config.yml -d /dev/sda
+INFO[0000] No install type specified...defaulting to generic 
+Installing from rancher/os:v1.5.2
+Continue [y/N]: y
+INFO[0004] start !isoinstallerloaded                    
+INFO[0004] trying to load /bootiso/rancheros/installer.tar.gz 
+f1b5933fe4b5: Loading layer  5.796MB/5.796MB
+41293a313af1: Loading layer   17.1MB/17.1MB
+e37715e4fba7: Loading layer   5.12kB/5.12kB
+52c635d0f117: Loading layer  11.85MB/11.85MB
+561a838a8b63: Loading layer  1.645MB/1.645MB
+3079d3fb22ab: Loading layer  1.536kB/1.536kB
+cefa9b354d90: Loading layer   2.56kB/2.56kB
+656bff4d662a: Loading layer   2.56kB/2.56kB
+9e5af0ca994b: Loading layer  3.072kB/3.072kB
+Loaded image: rancher/os-installer:latest
+INFO[0006] Loaded images from /bootiso/rancheros/installer.tar.gz 
+INFO[0006] starting installer container for rancher/os-installer:latest (new) 
+Installing from rancher/os-installer:latest
+mke2fs 1.44.5 (15-Dec-2018)
+64-bit filesystem support is not enabled.  The larger fields afforded by this feature enable full-strength checksumming.  Pass -O 64bit to rectify.
+Creating filesystem with 2620928 4k blocks and 2621440 inodes
+Filesystem UUID: 47346493-43a1-461e-90d6-9861d9bd9a29
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632
+
+Allocating group tables: done                            
+Writing inode tables: done                            
+Creating journal (16384 blocks): done
+Writing superblocks and filesystem accounting information: done 
+
+Continue with reboot [y/N]: n
+[rancher@rancher ~]$ sudo poweroff
+```
+
+Alterar a configuração da VM e remover boot via CD/DVD. A partir de agora a VM deve bootar do próprio disco recem instalado.
+
+Iniciar a VM novamente.
+
+
+
