@@ -134,3 +134,9 @@ Na máquina host, abrir um browser para o IP da VM usando a porta 8080 (exemplo:
 ### Configuração
 
 Adicionar uma novo nó na infraestrutura, através do menu INFRAESTRUCTURE > Node e escolher a opção Add host. Seguir as instruções da página. Ao final, copiar a linha de comando para registrar o node 
+
+
+# Referências
+
+- Simulating a data center with Kubernetes using virtual machines in your computer: https://medium.com/@shalithasuranga/simulating-a-data-center-with-virtual-machines-in-your-computer-76a434c02585
+- Configuring RancherOS: https://rancher.com/docs/os/v1.2/en/configuration/
