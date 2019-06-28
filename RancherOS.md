@@ -41,7 +41,7 @@ ssh_authorized_keys:
   - ssh-rsa <KEY>
 ```
 
-Gerar um par de chaves (usar puttygen.exe no Windows ou ssh-keygen no Linux) e copiar o conteúdo da chave pública para o campo <KEY> do arquivo cloud-config.yml.
+Gerar um par de chaves RSA (usar puttygen.exe no Windows ou ssh-keygen no Linux) e copiar o conteúdo da chave pública para o campo <KEY> do arquivo cloud-config.yml.
 
 
 
