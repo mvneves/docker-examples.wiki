@@ -134,7 +134,7 @@ Na máquina host, abrir um browser para o IP da VM usando a porta 8080 (exemplo:
 
 ### Configuração
 
-Adicionar uma novo nó na infraestrutura, através do menu INFRAESTRUCTURE > Node e escolher a opção Add host. Seguir as instruções da página. Ao final, copiar a linha de comando para registrar o node 
+Adicionar uma novo nó na infraestrutura, através do menu INFRAESTRUCTURE > Node e escolher a opção Add Node. Seguir as instruções da página. Ao final, copiar a linha de comando para registrar o node.
 
 
 # Referências
