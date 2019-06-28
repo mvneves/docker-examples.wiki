@@ -7,7 +7,7 @@
 - Baixar a última versão do RancherOS.iso (https://github.com/rancher/os/releases/)
 - Baixar os binários do putty.exe e puttygen.exe, se estiver usando Windows (https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
-# Configuração
+# Instalação
 
 Criar uma nova máquina virtual para o RancherOS usando VirtualBox com as seguintes configurações:
 
