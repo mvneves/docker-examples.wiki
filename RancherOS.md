@@ -22,21 +22,23 @@ Criar um arquivo
 
 #cloud-config
 
+#cloud-config
 
-`rancher:`
-  `network:`
-    `interfaces:`
-      `eth0:`
-        `address: <YOUR IP ADDRESS>/<SUBNET>`
-        `gateway: <YOUR GATEWAY IP>`
-        `mtu: 1500`
-        `dhcp: false`
-    `dns:`
-      `nameservers:`
-      `- 8.8.8.8`
-      `- 8.8.4.4`
+```
+rancher:
+  network:
+    interfaces:
+      eth0:
+        address: <YOUR IP ADDRESS>/<SUBNET>
+        gateway: <YOUR GATEWAY IP>
+        mtu: 1500
+        dhcp: false
+    dns:
+      nameservers:
+      - 8.8.8.8
+      - 8.8.4.4
 
-`ssh_authorized_keys:`
-  `- ssh-rsa <KEY>`
-<pre>
+ssh_authorized_keys:
+  - ssh-rsa <KEY>
+```
 
