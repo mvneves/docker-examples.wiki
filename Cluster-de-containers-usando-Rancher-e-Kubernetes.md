@@ -5,7 +5,7 @@ Esse tutorial descreve o processo de instalação de configuração de um "clust
 # Requisitos
 
 - Baixar a instalar a última versão do VirtualBox (https://www.virtualbox.org/)
-- Baixar a última versão do RancherOS.iso (https://github.com/rancher/os/releases/)
+- Baixar a imagem rancheros.iso da última versão do RancherOS (https://github.com/rancher/os/releases/)
 - Baixar os binários do putty.exe e puttygen.exe, se estiver usando Windows (https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 # RancherOS
