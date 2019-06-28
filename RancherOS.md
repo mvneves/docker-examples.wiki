@@ -18,5 +18,25 @@ Criar uma nova máquina virtual para o RancherOS usando VirtualBox com as seguin
 - Armazenamento: selecionar rancheros.iso para bootar via CD/DVD
 - Rede: Bridged Adapter
 
+Criar um arquivo 
 
+#cloud-config
+
+
+`rancher:`
+  `network:`
+    `interfaces:`
+      `eth0:`
+        `address: <YOUR IP ADDRESS>/<SUBNET>`
+        `gateway: <YOUR GATEWAY IP>`
+        `mtu: 1500`
+        `dhcp: false`
+    `dns:`
+      `nameservers:`
+      `- 8.8.8.8`
+      `- 8.8.4.4`
+
+`ssh_authorized_keys:`
+  `- ssh-rsa <KEY>`
+<pre>
 
