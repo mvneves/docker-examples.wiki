@@ -119,4 +119,11 @@ Logar na VM via SSH (dessa vez usando a chave privada criada anteriormente).
 
 Alterar a senha da VM novamente.
 
+## Rancher
+
+Loger na VM via SSH e instalar iniciar um container contando o rancher:
+
+```
+sudo docker run -d --restart=unless-stopped -p 8080:8080 rancher/server:stable
+```
 
