@@ -1,4 +1,4 @@
-# Cluster de containers usando Rancher e Kubernetes
+# Containers usando Rancher e Kubernetes
 
 Esse tutorial descreve o processo de instalação de configuração de um "cluster" para orquestração de containers. 
 
