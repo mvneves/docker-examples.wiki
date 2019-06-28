@@ -124,7 +124,7 @@ Alterar a senha da VM novamente.
 
 ## Instalação
 
-Loger na VM via SSH e instalar iniciar um container contando o rancher:
+Logar na VM via SSH e instalar iniciar um container contando o rancher:
 
 ```
 sudo docker run -d --restart=unless-stopped -p 8080:8080 rancher/server:stable
