@@ -26,5 +26,10 @@ O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas
 
 - **Grupos:** de 3 a 4 integrantes.
 - **Entrega:** Envio por e-mail do arquivo do relatório no seguinte padrão de nome TR_Virtualizacao_NomeAluno1NomeAluno2.pdf.
-- Data Entrega: 07/07/2019 até as 23:59.
+- **Data Entrega**: 07/07/2019 até as 23:59.
+
+
+## Referênicias
+
+1. Modelo para Publicação de Artigos da SBC: http://www.sbc.org.br/documentos-da-sbc/summary/169-templates-para-artigos-e-capitulos-de-livros/878-modelosparapublicaodeartigos
 
