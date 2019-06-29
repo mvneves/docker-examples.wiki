@@ -28,7 +28,7 @@ O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas
 - **Entrega:** Envio por e-mail do arquivo do relatório em formato PDF.
 - **Data Entrega**: 07/07/2019 até as 23:59.
 
-## Referênicias
+## Referências
 
 1. Modelo para Publicação de Artigos da SBC: http://www.sbc.org.br/documentos-da-sbc/summary/169-templates-para-artigos-e-capitulos-de-livros/878-modelosparapublicaodeartigos
 2. Performance Evaluation of Container-based Virtualization for High Performance Computing Environments: http://marceloneves.org/papers/pdp2013-containers.pdf
