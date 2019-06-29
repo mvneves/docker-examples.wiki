@@ -141,3 +141,4 @@ Adicionar uma novo nó na infraestrutura, através do menu INFRAESTRUCTURE > Nod
 
 - Simulating a data center with Kubernetes using virtual machines in your computer: https://medium.com/@shalithasuranga/simulating-a-data-center-with-virtual-machines-in-your-computer-76a434c02585
 - Configuring RancherOS: https://rancher.com/docs/os/v1.2/en/configuration/
+- RancherOS: Installing to hard disk: https://sdbrett.com/BrettsITBlog/2017/01/rancheros-installing-to-hard-disk/
