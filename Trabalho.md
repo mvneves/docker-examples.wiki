@@ -1,4 +1,4 @@
-# Trabalho: Análise de Desempenho de Sistemas de Virtualização
+# Análise de Desempenho de Sistemas de Virtualização
 
 ## Objetivos
 
