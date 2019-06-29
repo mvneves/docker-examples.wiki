@@ -18,7 +18,7 @@ Utilizar microbenchmarks para analisar isoladamente o desempenho de:
 - Memória (ex: sysbench, STREAM)
 - Disco (ex: hdparm, IOZONE, sysbench)
 
-Utilizar uma aplicação real de livre escolha do aluno. **Importante:** Como avaliar o desempenho da aplicação escolhida? 
+Utilizar uma aplicação real de livre escolha do aluno. **Importante:** Como avaliar o desempenho da aplicação escolhida? (ex: Sysbench, DBT2, ApacheBench, etc.)
 
 O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas) seguindo o modelo da SBC. Entregar o trabalho via e-mail até a data especificada. Trabalhos que não tenham sido entregues até a data limite não serão aceitos.
 
