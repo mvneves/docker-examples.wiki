@@ -1,0 +1,29 @@
+
+## Objetivos
+
+O objetivo geral do trabalho é comparar o desempenho de diferentes tecnologias de virtualização utilizado microbenchmarks e aplicações reais. A comparação de incluir no mínimo um sistema de virtualização baseada em máquina virtual (ex: Xen, VMWare, VirtualBox, etc.) e um sistema de virtualização baseada em containers (ex: Docker, LXC, etc.).
+
+Os objetivos específicos incluem:
+- estudo do overhead de desempenho da virtualização baseada em máquina virtual;
+- estudo do overhead de desempenho da virtualização baseada em container;
+- comparação de desempenho entre ambientes de virtualização com um ambiente sem virtualização (nativo).
+
+## Descrição
+
+O trabalho consiste na comparação de desempenho entre diferentes ambientes de virtualização.
+
+Utilizar microbenchmarks para analisar isoladamente o desempenho de:
+- CPU (ex: Linpack)
+- Memória (ex: STREAM)
+- Disco (ex: IOZONE)
+
+Utilizar uma aplicação real de livre escolha do aluno.
+
+O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas) seguindo o modelo da SBC. Entregar o trabalho via e-mail até a data especificada. Trabalhos que não tenham sido entregues até a data limite não serão aceitos.
+
+## Resultados e Entrega
+
+- **Grupos:** de 3 a 4 integrantes.
+- **Entrega:** Envio por e-mail do arquivo do relatório no seguinte padrão de nome TR_Virtualizacao_NomeAluno1NomeAluno2.pdf.
+- Data Entrega: 07/07/2019 até as 23:59.
+
