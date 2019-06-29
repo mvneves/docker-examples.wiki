@@ -32,4 +32,4 @@ O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas
 ## Referênicias
 
 1. Modelo para Publicação de Artigos da SBC: http://www.sbc.org.br/documentos-da-sbc/summary/169-templates-para-artigos-e-capitulos-de-livros/878-modelosparapublicaodeartigos
-
+2. Performance Evaluation of Container-based Virtualization for High Performance Computing Environments: http://marceloneves.org/papers/pdp2013-containers.pdf
