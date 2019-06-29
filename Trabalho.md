@@ -25,9 +25,8 @@ O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas
 ## Resultados e Entrega
 
 - **Grupos:** de 3 a 4 integrantes.
-- **Entrega:** Envio por e-mail do arquivo do relatório no seguinte padrão de nome TR_Virtualizacao_NomeAluno1NomeAluno2.pdf.
+- **Entrega:** Envio por e-mail do arquivo do relatório em formato PDF.
 - **Data Entrega**: 07/07/2019 até as 23:59.
-
 
 ## Referênicias
 
