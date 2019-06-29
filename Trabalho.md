@@ -14,11 +14,11 @@ Os objetivos específicos incluem:
 O trabalho consiste na comparação de desempenho entre diferentes ambientes de virtualização.
 
 Utilizar microbenchmarks para analisar isoladamente o desempenho de:
-- CPU (ex: Linpack)
-- Memória (ex: STREAM)
-- Disco (ex: IOZONE)
+- CPU (ex: sysbench, Linpack)
+- Memória (ex: sysbench, STREAM)
+- Disco (ex: hdparm, IOZONE, sysbench)
 
-Utilizar uma aplicação real de livre escolha do aluno.
+Utilizar uma aplicação real de livre escolha do aluno. **Importante:** Como avaliar o desempenho da aplicação escolhida? 
 
 O relatório deve ter no máximo 2 páginas (pode ser em formato de duas colunas) seguindo o modelo da SBC. Entregar o trabalho via e-mail até a data especificada. Trabalhos que não tenham sido entregues até a data limite não serão aceitos.
 
