@@ -9,6 +9,8 @@ Nessa tarefa você fará o passo a passo para começar a utilizar container com 
 
 Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. Para mais informações, consulte o passo 1 da página [Criando uma instância de máquina virtual do EC2](https://github.com/mvneves/Flask-AWS-Example/wiki/Criando-uma-inst%C3%A2ncia-de-m%C3%A1quina-virtual-do-EC2#parte-1-criar-uma-nova-inst%C3%A2ncia).
 
+Também pode ser realizado em uma máquina local Linux.
+
 ## Passo 1 - Instalando o Docker
 
 Apagando instalações antigas:
