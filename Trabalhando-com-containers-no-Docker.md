@@ -373,13 +373,13 @@ RUN apt-get install -y \
     apache2 \
  && rm -rf /var/lib/apt/lists/*
 
-# Copia o arquivo HTML
+# Copia o arquivo html
 COPY ./index.html /var/www/html/
  
-# Expõe o Apache
+# Expõe a porta do apache
 EXPOSE 80
  
-# Executa o Apache
+# Executa o apache
 CMD ["/usr/sbin/apache2ctl", "-DFOREGROUND"]
 </pre>
 
