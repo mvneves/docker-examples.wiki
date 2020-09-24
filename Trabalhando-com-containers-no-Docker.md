@@ -156,7 +156,7 @@ admiringworm/ubuntu               Base ubuntu images based on the official u... 
 ...
 </pre>
 
-Na coluna OFICIAL, OK indica uma imagem construída e suportada pela empresa por trás do projeto. Uma vez que você tenha identificado a imagem que você gostaria de usar, você pode baixá-la para seu computador utilizando o subcomando pull, dessa forma:
+Na coluna OFFICIAL, OK indica uma imagem construída e suportada pela empresa por trás do projeto. Uma vez que você tenha identificado a imagem que você gostaria de usar, você pode baixá-la para seu computador utilizando o subcomando pull, dessa forma:
 
 <pre>
 docker pull ubuntu
