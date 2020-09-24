@@ -1,7 +1,7 @@
 
 ## Introdução
 
-O Docker é um sistema que torna simples e fácil executar processos de aplicação em um container, que é como uma máquina virtual, apenas mais portátil, mais amigável, e mais dependente do sistema operacional do host. Para uma introdução detalhada aos diferentes componentes do container Docker, confira [The Docker Ecosystem: An Introduction to Common Components](https://www.digitalocean.com/community/tutorials/the-docker-ecosystem-an-introduction-to-common-components).
+O Docker é um sistema que torna simples e fácil executar processos de aplicação em um container, que é como uma máquina virtual, mas mais portátil, mais amigável, e mais dependente do sistema operacional do host. Para uma introdução detalhada aos diferentes componentes do container Docker, confira [The Docker Ecosystem: An Introduction to Common Components](https://www.digitalocean.com/community/tutorials/the-docker-ecosystem-an-introduction-to-common-components).
 
 Nessa tarefa você fará o passo a passo para começar a utilizar container com Docker.
 
