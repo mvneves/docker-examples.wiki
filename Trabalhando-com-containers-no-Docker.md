@@ -7,7 +7,17 @@ Nessa tarefa você fará o passo a passo para começar a utilizar container com 
 
 ## Passo 0 - Preparação do ambiente de teste
 
-Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. Para mais informações, consulte o passo 1 da página [Criando uma instância de máquina virtual do EC2](https://github.com/mvneves/Flask-AWS-Example/wiki/Criando-uma-inst%C3%A2ncia-de-m%C3%A1quina-virtual-do-EC2#parte-1-criar-uma-nova-inst%C3%A2ncia).
+Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS:
+
+
+1. Acessar a [console do AWS](https://console.aws.amazon.com);
+2. Escolher a região us-east-1 (N. Virginia);
+3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
+4. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
+5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
+8. Testar o acesso a instância criada através via SSH.
+
+
 
 Também pode ser realizado em uma máquina Linux local.
 
