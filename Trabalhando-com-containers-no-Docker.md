@@ -9,14 +9,12 @@ Nessa tarefa você fará o passo a passo para começar a utilizar container com 
 
 Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS:
 
-
 1. Acessar a [console do AWS](https://console.aws.amazon.com);
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
 4. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
 8. Testar o acesso a instância criada através via SSH.
-
 
 
 Também pode ser realizado em uma máquina Linux local.
@@ -48,7 +46,7 @@ Você precisará deslogar e logar novamente com o mesmo usuário para habilitar 
 
 Utilzie o comando `groups` para verificar se o procedimento funcionou, por exemplo:
 <pre>
-$ groups
+groups
 ubuntu adm dialout cdrom floppy sudo audio dip video plugdev lxd netdev docker
 </pre>
 
