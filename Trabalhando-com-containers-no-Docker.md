@@ -234,7 +234,7 @@ Para salvar o estado do container como uma nova imagem, primeiro saia dele:
 exit
 </pre>
 
-Depois, commite as alterações para uma nova instância de imagem Docker utilizando o seguinte comando. O ID do container é o que você anotou anteriormente no roteiro quando você iniciou a sessão interativa de docker. Você também pode obter o ID do container através do comando "docker ps -a".
+Depois, commite as alterações para uma nova instância de imagem Docker utilizando o seguinte comando. O ID do container é o que você anotou anteriormente no roteiro quando você iniciou a sessão interativa de docker. Você também pode obter o ID do container através do comando `docker ps -a`.
 
 docker commit -m "O que você fez na imagem" -a "Nome do Autor" id-do-container nome-da-nova-imagem
 
