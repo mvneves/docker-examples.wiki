@@ -303,10 +303,10 @@ Para iniciar novamente um container inativo, utilize o comando start:
 docker start id-do-container
 </pre>
 
-Para acessar o terminal de um container, utilize o seguinte comando:
+Para acessar o terminal de um container em execução, utilize o seguinte comando:
 
 <pre>
-docker exec -it id-do-container bash
+docker attach id-do-container
 </pre>
 
 ## Passo 8 - Carregando imagens Docker para um repositório remoto
