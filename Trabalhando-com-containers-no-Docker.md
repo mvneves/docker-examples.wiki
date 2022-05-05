@@ -5,7 +5,9 @@ O Docker é um sistema que torna simples e fácil executar processos de aplicaç
 
 Nessa tarefa você fará o passo a passo para começar a utilizar container com Docker.
 
-## Passo 0 - Preparação do ambiente de teste
+## Passo 0 - Preparação do ambiente de teste (Opcional)
+
+Essa atividade pode ser realizada tanto em uma máquina local Linux (ex: laboratório labredes) quanto em uma máquina virtual na nuvem. Caso seja utilizada uma máquina local, pular para o passo 1.
 
 Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS:
 
@@ -16,8 +18,6 @@ Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS:
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
 8. Testar o acesso a instância criada através via SSH.
 
-
-Também pode ser realizado em uma máquina Linux local.
 
 ## Passo 1 - Instalando o Docker
 
