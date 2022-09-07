@@ -217,7 +217,7 @@ apt-get update
 A seguir instale qualquer aplicação nele. Vamos instalar o interpretador do python, por exemplo.
 
 <pre>
-apt-get install python
+apt-get install python3
 </pre>
 
 ## Passo 6 - Salvando alterações em um container para uma imagem Docker
