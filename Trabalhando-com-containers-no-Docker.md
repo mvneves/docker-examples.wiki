@@ -397,16 +397,26 @@ Criar uma imagem:
 docker build -t webserver .
 </pre>
 
+Visualizar imagem criada:
+<pre>
+docker images
+</pre>
+
 Executar o container:
 
 <pre>
-docker run -t -d -p 8080:80 webserver
+docker run -t -d -p 8080:80 --name myserver webserver
 </pre>
 
 Para testar, acesse o endereço IP público da máquina virtual através do seu browser, caso esteja utilizando o ambiente AWS. Se estiver executando o container localmente, acessar diretamente o endereço http://localhost:8080. Ou pelo terminal da seguinte forma: 
 
 <pre>
 curl http://localhost:8080
+</pre>
+
+Para o container:
+<pre>
+docker stop myserver
 </pre>
 
 ## Referências
