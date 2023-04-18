@@ -400,13 +400,13 @@ docker build -t webserver .
 Executar o container:
 
 <pre>
-docker run -t -d -p 80:80 webserver
+docker run -t -d -p 8080:80 webserver
 </pre>
 
-Para testar, acesse o endereço IP público da máquina virtual através do seu browser, caso esteja utilizando o ambiente AWS. Se estiver executando o container localmente, acessar diretamente o endereço http://localhost. Ou pelo terminal da seguinte forma: 
+Para testar, acesse o endereço IP público da máquina virtual através do seu browser, caso esteja utilizando o ambiente AWS. Se estiver executando o container localmente, acessar diretamente o endereço http://localhost:8080. Ou pelo terminal da seguinte forma: 
 
 <pre>
-curl http://localhost
+curl http://localhost:8080
 </pre>
 
 ## Referências
