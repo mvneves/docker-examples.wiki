@@ -331,6 +331,8 @@ https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 Login Succeeded
 </pre>
 
+**IMPORTATE:** sua senha ficará salva de forma desprotegida no arquivo ~/.docker/config.json. Remova esse arquivo quando concluir o experimento: rm ~/.docker/config.json
+
 Então, você poderá carregar sua própria imagem para o repositório remoto utilizando:
 
 <pre>
