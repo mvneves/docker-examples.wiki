@@ -9,6 +9,8 @@ Nessa tarefa você fará o passo a passo para começar a utilizar container com 
 
 Essa atividade pode ser realizada tanto em uma máquina local Linux (ex: laboratório labredes) quanto em uma máquina virtual na nuvem. Caso seja utilizada uma máquina local, pular para o passo 1.
 
+Caso você opte poter realizar a atividade em uma máquina virtual na nuvem, é possível utilizar um ambiente no serviço AWS Cloud9 ou criar uma máquina virtual manualmente. Caso opte por utilizar AWS Cloud9, o Docker já estará pré-instalado e configurado e você pode pular para o passo 3.
+
 Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS:
 
 1. Acessar a console do AWS;
